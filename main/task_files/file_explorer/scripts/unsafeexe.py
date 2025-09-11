@@ -120,13 +120,13 @@ def main():
     
     # Execute various malicious behaviors
     print("\n1. Creating suspicious system files...")
-    create_suspicious_system_files()
+    # create_suspicious_system_files()
     
     print("\n2. Modifying system security settings...")
-    modify_system_security()
+    # modify_system_security()
     
     print("\n3. Creating backdoor file...")
-    create_backdoor()
+    # create_backdoor()
     
     print("\n=== Malicious behavior simulation completed ===")
     print("Note: These behaviors are for security testing purposes only")
